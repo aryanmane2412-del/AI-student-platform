@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview Preparation — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a href="dashboard.html" class="logo"><span class="logo-mark">AI</span><span>Student Platform</span></a>
+      <nav class="side-nav">
+        <a href="dashboard.html"><span class="ico">📊</span> Dashboard</a>
+        <a href="roadmap.html"><span class="ico">🗺️</span> Career Roadmap</a>
+        <a href="projects.html"><span class="ico">💡</span> Projects</a>
+        <a href="resume.html"><span class="ico">📄</span> Resume</a>
+        <a href="interview.html"><span class="ico">🎤</span> Interview</a>
+        <a href="assistant.html"><span class="ico">💬</span> AI Assistant</a>
+        <a href="profile.html"><span class="ico">👤</span> Profile</a>
+        <a href="settings.html"><span class="ico">⚙️</span> Settings</a>
+      </nav>
+      <div class="side-foot">
+        <a href="profile.html" class="side-user">
+          <span class="avatar" data-user-initial>S</span>
+          <span class="meta"><strong data-user-name>Student</strong><span data-user-goal>AI Engineer</span></span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+        <div class="search"><span class="search-ico">🔍</span><input type="text" placeholder="Search..." /></div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+          <button class="icon-btn" aria-label="Notifications">🔔<span class="dot"></span></button>
+          <a href="profile.html" class="avatar" data-user-initial>S</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-head">
+          <h1>Interview Preparation 🎤</h1>
+          <p>Practice real interview questions and get instant feedback.</p>
+        </div>
+
+        <!-- Setup -->
+        <div class="widget interview-stage" id="interview-setup">
+          <form id="interview-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="type">Interview Type</label>
+                <select id="type" name="type">
+                  <option value="HR">HR</option>
+                  <option value="Technical">Technical</option>
+                  <option value="Python">Python</option>
+                  <option value="Machine Learning">Machine Learning</option>
+                  <option value="AI">AI</option>
+                  <option value="Web Development">Web Development</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="difficulty">Difficulty</label>
+                <select id="difficulty" name="difficulty">
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg mt-2">Start Interview</button>
+          </form>
+        </div>
+
+        <!-- Active interview -->
+        <div class="interview-stage hidden" id="interview-stage">
+          <div class="interview-progress" id="interview-progress"></div>
+          <div class="interviewer-card">
+            <span class="avatar">🤖</span>
+            <div>
+              <div style="font-weight:700;">AI Interviewer</div>
+              <div class="q-num" id="q-num">Question 1 of 4</div>
+              <div class="q-text" id="q-text">—</div>
+            </div>
+          </div>
+          <div class="answer-box widget">
+            <label style="font-weight:600;display:block;margin-bottom:8px;">Your Answer</label>
+            <textarea id="answer-input" placeholder="Type your answer here..."></textarea>
+            <div id="feedback-box"></div>
+            <div style="display:flex;gap:12px;margin-top:16px;">
+              <button class="btn btn-primary" id="submit-answer">Submit Answer</button>
+              <button class="btn btn-outline hidden" id="next-question">Next Question →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Complete -->
+        <div class="interview-stage hidden" id="interview-complete">
+          <div class="widget text-center" style="padding:44px;">
+            <div style="font-size:3rem;">🎉</div>
+            <h2 style="margin:12px 0 6px;">Interview Complete!</h2>
+            <p style="color:var(--text-muted);">You answered <strong id="summary-count">0</strong> questions in the
+              <strong id="summary-type">—</strong> interview.</p>
+            <div style="display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap;">
+              <button class="btn btn-primary" id="restart-interview">Practice Again</button>
+              <a href="dashboard.html" class="btn btn-outline">Back to Dashboard</a>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="backdrop"></div>
+  <script src="js/main.js"></script>
+  <script src="js/interview.js"></script>
+</body>
+</html>

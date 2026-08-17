@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Roadmap — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a href="dashboard.html" class="logo">
+        <span class="logo-mark">AI</span><span>Student Platform</span>
+      </a>
+      <nav class="side-nav">
+        <a href="dashboard.html"><span class="ico">📊</span> Dashboard</a>
+        <a href="roadmap.html"><span class="ico">🗺️</span> Career Roadmap</a>
+        <a href="projects.html"><span class="ico">💡</span> Projects</a>
+        <a href="resume.html"><span class="ico">📄</span> Resume</a>
+        <a href="interview.html"><span class="ico">🎤</span> Interview</a>
+        <a href="assistant.html"><span class="ico">💬</span> AI Assistant</a>
+        <a href="profile.html"><span class="ico">👤</span> Profile</a>
+        <a href="settings.html"><span class="ico">⚙️</span> Settings</a>
+      </nav>
+      <div class="side-foot">
+        <a href="profile.html" class="side-user">
+          <span class="avatar" data-user-initial>S</span>
+          <span class="meta"><strong data-user-name>Student</strong><span data-user-goal>AI Engineer</span></span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+        <div class="search"><span class="search-ico">🔍</span><input type="text" placeholder="Search..." /></div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+          <button class="icon-btn" aria-label="Notifications">🔔<span class="dot"></span></button>
+          <a href="profile.html" class="avatar" data-user-initial>S</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="roadmap-head">
+          <div class="page-head" style="margin-bottom:0;">
+            <h1><span data-goal>AI Engineer</span> Career Roadmap</h1>
+            <p>Follow the stages, mark your progress, and watch your journey unfold.</p>
+          </div>
+          <div class="roadmap-progress-box">
+            <div class="progress-ring" data-pct="0" style="width:84px;height:84px;">
+              <div class="inner" style="width:62px;height:62px;">
+                <strong style="font-size:1.1rem;">0%</strong>
+              </div>
+            </div>
+            <div>
+              <div style="font-weight:700;">Overall Progress</div>
+              <div id="rm-count" style="font-size:0.85rem;color:var(--text-muted);">0 of 0 skills completed</div>
+            </div>
+          </div>
+        </div>
+
+        <p style="color:var(--text-muted);margin-bottom:20px;font-size:0.9rem;">
+          💡 Tip: click a status badge to cycle it through <strong>Not Started → In Progress → Completed</strong>.
+        </p>
+
+        <div class="timeline" id="timeline"><!-- rendered by JS --></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="backdrop"></div>
+  <script src="js/main.js"></script>
+  <script src="js/roadmap.js"></script>
+</body>
+</html>

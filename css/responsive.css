@@ -1,0 +1,214 @@
+/* ==========================================================================
+   AI Student Platform — Responsive Styles
+   Breakpoints: 1024px (laptop), 768px (tablet), 560px (mobile).
+   ========================================================================== */
+
+/* ---------- <= 1024px : laptop / small desktop ---------- */
+@media (max-width: 1024px) {
+  .features-grid,
+  .steps,
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- <= 900px : collapse app sidebar to off-canvas ---------- */
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    transform: translateX(-100%);
+    transition: transform var(--transition);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .backdrop.show {
+    display: block;
+  }
+
+  .topbar .menu-btn {
+    display: block;
+  }
+
+  .resume-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-preview-wrap {
+    position: static;
+  }
+}
+
+/* ---------- <= 768px : tablet ---------- */
+@media (max-width: 768px) {
+  .section {
+    padding-block: 56px;
+  }
+
+  /* Public nav -> hamburger */
+  .nav-links {
+    position: fixed;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px 24px;
+    transform: translateY(-140%);
+    transition: transform var(--transition);
+    box-shadow: var(--shadow-lg);
+    z-index: 90;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-actions .btn-outline {
+    display: none;
+  }
+
+  /* Hero stacks */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-copy p.lead {
+    margin-inline: auto;
+  }
+
+  .hero-cta,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  /* Auth stacks */
+  .auth-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-aside {
+    display: none;
+  }
+
+  .auth-card > .logo {
+    display: inline-flex;
+  }
+
+  /* Onboarding */
+  .onboard-card {
+    padding: 28px 22px;
+  }
+
+  .options.cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Feature/steps/pricing single column */
+  .features-grid,
+  .steps,
+  .pricing-grid,
+  .grid-3,
+  .grid-2,
+  .form-grid,
+  .quick-actions,
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .content {
+    padding: 22px 16px 50px;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ---------- <= 560px : mobile ---------- */
+@media (max-width: 560px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .hero-stats {
+    gap: 20px;
+  }
+
+  .hero-stats .stat strong {
+    font-size: 1.35rem;
+  }
+
+  .options {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-banner {
+    padding: 40px 22px;
+  }
+
+  .msg {
+    max-width: 90%;
+  }
+
+  .search {
+    display: none;
+  }
+
+  .page-head h1 {
+    font-size: 1.4rem;
+  }
+
+  .theme-choice {
+    flex-direction: column;
+  }
+}
+
+/* Prevent horizontal scroll everywhere */
+html, body {
+  overflow-x: hidden;
+}

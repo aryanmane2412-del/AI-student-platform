@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- ===== Sidebar ===== -->
+    <aside class="sidebar">
+      <a href="dashboard.html" class="logo">
+        <span class="logo-mark">AI</span>
+        <span>Student Platform</span>
+      </a>
+      <nav class="side-nav">
+        <a href="dashboard.html"><span class="ico">📊</span> Dashboard</a>
+        <a href="roadmap.html"><span class="ico">🗺️</span> Career Roadmap</a>
+        <a href="projects.html"><span class="ico">💡</span> Projects</a>
+        <a href="resume.html"><span class="ico">📄</span> Resume</a>
+        <a href="interview.html"><span class="ico">🎤</span> Interview</a>
+        <a href="assistant.html"><span class="ico">💬</span> AI Assistant</a>
+        <a href="profile.html"><span class="ico">👤</span> Profile</a>
+        <a href="settings.html"><span class="ico">⚙️</span> Settings</a>
+      </nav>
+      <div class="side-foot">
+        <a href="profile.html" class="side-user">
+          <span class="avatar" data-user-initial>S</span>
+          <span class="meta">
+            <strong data-user-name>Student</strong>
+            <span data-user-goal>AI Engineer</span>
+          </span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ===== Main ===== -->
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+        <div class="search">
+          <span class="search-ico">🔍</span>
+          <input type="text" placeholder="Search courses, projects, skills..." />
+        </div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+          <button class="icon-btn" aria-label="Notifications">🔔<span class="dot"></span></button>
+          <a href="profile.html" class="avatar" data-user-initial>S</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="page-head">
+          <h1><span data-greeting>Good afternoon, Student</span> 👋</h1>
+          <p>Here's your progress. Keep the momentum going!</p>
+        </div>
+
+        <!-- Stat cards -->
+        <div class="grid grid-4" style="margin-bottom:20px;">
+          <div class="stat-card">
+            <div class="label">🎯 Career Goal</div>
+            <div class="num" style="font-size:1.35rem;" data-goal>AI Engineer</div>
+            <div class="trend">On track</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">📈 Overall Progress</div>
+            <div class="num">60%</div>
+            <div class="trend">▲ 8% this week</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">✅ Tasks Today</div>
+            <div class="num" id="task-count-stat">0/4</div>
+            <div class="trend">Keep going</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">🔥 Streak</div>
+            <div class="num">7 days</div>
+            <div class="trend">Personal best</div>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- Progress ring -->
+          <div class="widget">
+            <div class="widget-head"><h3>Goal Progress</h3></div>
+            <div class="progress-ring" data-pct="60">
+              <div class="inner">
+                <strong>60%</strong>
+                <span>to your goal</span>
+              </div>
+            </div>
+            <p class="text-center mt-2" style="color:var(--text-muted);font-size:0.88rem;">
+              You're 60% of the way to becoming an <strong data-goal>AI Engineer</strong>.
+            </p>
+          </div>
+
+          <!-- Today's tasks -->
+          <div class="widget">
+            <div class="widget-head">
+              <h3>Today's Tasks</h3>
+              <span class="link" id="task-count">0/4 done</span>
+            </div>
+            <div class="task-list" id="task-list"><!-- rendered by JS --></div>
+          </div>
+
+          <!-- Skills -->
+          <div class="widget">
+            <div class="widget-head">
+              <h3>Your Skills</h3>
+              <a href="roadmap.html">View roadmap</a>
+            </div>
+            <div id="skill-list"><!-- rendered by JS --></div>
+          </div>
+        </div>
+
+        <!-- Quick actions -->
+        <div class="widget" style="margin-top:20px;">
+          <div class="widget-head"><h3>Quick Actions</h3></div>
+          <div class="quick-actions">
+            <div class="quick-action" data-goto="roadmap.html">
+              <span class="qi">🗺️</span> Generate Roadmap
+            </div>
+            <div class="quick-action" data-goto="projects.html">
+              <span class="qi">💡</span> Create Project
+            </div>
+            <div class="quick-action" data-goto="resume.html">
+              <span class="qi">📄</span> Build Resume
+            </div>
+            <div class="quick-action" data-goto="interview.html">
+              <span class="qi">🎤</span> Practice Interview
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="backdrop"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

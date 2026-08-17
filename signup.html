@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- ===== Signup view ===== -->
+  <div id="signup-view">
+    <div class="auth-wrap">
+      <aside class="auth-aside">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">AI</span>
+          <span>Student Platform</span>
+        </a>
+        <div>
+          <h2>Start your journey 🚀</h2>
+          <p>Create your free account and get a personalized career roadmap, projects, and interview prep — all powered by AI.</p>
+        </div>
+        <div class="auth-quote">
+          <p>"I built my first ML project and cracked my internship interview using this platform."</p>
+          <div class="who">— Rohan, B.Tech Student</div>
+        </div>
+      </aside>
+
+      <main class="auth-main">
+        <div class="auth-card">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">AI</span>
+            <span>Student Platform</span>
+          </a>
+          <h1>Create your account</h1>
+          <p class="sub">It's free and takes less than a minute.</p>
+
+          <form id="signup-form" novalidate>
+            <div class="field">
+              <label for="fullname">Full name</label>
+              <input type="text" id="fullname" placeholder="Your full name" autocomplete="name" />
+              <div class="error">Please enter your full name</div>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="you@example.com" autocomplete="email" />
+              <div class="error">Enter a valid email address</div>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input type="password" id="password" placeholder="At least 6 characters" autocomplete="new-password" />
+              <div class="error">Use at least 6 characters</div>
+            </div>
+            <div class="field">
+              <label for="confirm">Confirm password</label>
+              <input type="password" id="confirm" placeholder="Re-enter your password" autocomplete="new-password" />
+              <div class="error">Passwords do not match</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Create Account</button>
+          </form>
+
+          <p class="auth-foot">Already have an account? <a href="login.html">Log in</a></p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ===== Onboarding view (hidden until signup completes) ===== -->
+  <div id="onboarding-view" class="onboarding hidden">
+    <div class="onboard-card">
+      <div class="onboard-progress"><span style="width:14%"></span></div>
+      <div class="onboard-step-label">Step 1 of 7</div>
+
+      <!-- Step 1: Name -->
+      <div class="onboard-step active" data-key="name" data-type="input">
+        <h2>What's your name?</h2>
+        <p class="hint">Let's personalize your experience.</p>
+        <div class="field">
+          <label for="ob-name">Full name</label>
+          <input type="text" id="ob-name" placeholder="e.g. Aryan Sharma" />
+        </div>
+      </div>
+
+      <!-- Step 2: College -->
+      <div class="onboard-step" data-key="college" data-type="input">
+        <h2>Which college do you attend?</h2>
+        <p class="hint">This helps us tailor recommendations.</p>
+        <div class="field">
+          <label for="ob-college">College name</label>
+          <input type="text" id="ob-college" placeholder="e.g. ABC Institute of Technology" />
+        </div>
+      </div>
+
+      <!-- Step 3: Course -->
+      <div class="onboard-step" data-key="course" data-type="single">
+        <h2>What are you studying?</h2>
+        <p class="hint">Choose your current course.</p>
+        <div class="options cols-3">
+          <div class="option">B.Sc AI</div>
+          <div class="option">BCA</div>
+          <div class="option">B.Tech</div>
+          <div class="option">B.Sc Computer Science</div>
+          <div class="option">B.Com</div>
+          <div class="option">Other</div>
+        </div>
+      </div>
+
+      <!-- Step 4: Year -->
+      <div class="onboard-step" data-key="year" data-type="single">
+        <h2>Which year are you in?</h2>
+        <p class="hint">We'll adjust the pace of your plan.</p>
+        <div class="options">
+          <div class="option">1st Year</div>
+          <div class="option">2nd Year</div>
+          <div class="option">3rd Year</div>
+          <div class="option">4th Year</div>
+        </div>
+      </div>
+
+      <!-- Step 5: Skills (multi) -->
+      <div class="onboard-step" data-key="skills" data-type="multi">
+        <h2>What skills do you already have?</h2>
+        <p class="hint">Select all that apply — you can add more later.</p>
+        <div class="options cols-3" data-multi="true">
+          <div class="option">Python</div>
+          <div class="option">Java</div>
+          <div class="option">JavaScript</div>
+          <div class="option">HTML/CSS</div>
+          <div class="option">SQL</div>
+          <div class="option">Machine Learning</div>
+        </div>
+      </div>
+
+      <!-- Step 6: Career goal -->
+      <div class="onboard-step" data-key="goal" data-type="single">
+        <h2>What's your career goal?</h2>
+        <p class="hint">We'll build your roadmap around this.</p>
+        <div class="options cols-3">
+          <div class="option">AI Engineer</div>
+          <div class="option">Software Engineer</div>
+          <div class="option">Data Scientist</div>
+          <div class="option">Data Analyst</div>
+          <div class="option">Web Developer</div>
+          <div class="option">Entrepreneur</div>
+        </div>
+      </div>
+
+      <!-- Step 7: Study time -->
+      <div class="onboard-step" data-key="studytime" data-type="single">
+        <h2>How much time can you study daily?</h2>
+        <p class="hint">Be realistic — consistency beats intensity.</p>
+        <div class="options">
+          <div class="option">1 hour</div>
+          <div class="option">2 hours</div>
+          <div class="option">3 hours</div>
+          <div class="option">4+ hours</div>
+        </div>
+      </div>
+
+      <div class="onboard-nav">
+        <button class="btn btn-outline" data-prev>Back</button>
+        <button class="btn btn-primary" data-next>Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

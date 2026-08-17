@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a href="dashboard.html" class="logo"><span class="logo-mark">AI</span><span>Student Platform</span></a>
+      <nav class="side-nav">
+        <a href="dashboard.html"><span class="ico">📊</span> Dashboard</a>
+        <a href="roadmap.html"><span class="ico">🗺️</span> Career Roadmap</a>
+        <a href="projects.html"><span class="ico">💡</span> Projects</a>
+        <a href="resume.html"><span class="ico">📄</span> Resume</a>
+        <a href="interview.html"><span class="ico">🎤</span> Interview</a>
+        <a href="assistant.html"><span class="ico">💬</span> AI Assistant</a>
+        <a href="profile.html"><span class="ico">👤</span> Profile</a>
+        <a href="settings.html"><span class="ico">⚙️</span> Settings</a>
+      </nav>
+      <div class="side-foot">
+        <a href="profile.html" class="side-user">
+          <span class="avatar" data-user-initial>S</span>
+          <span class="meta"><strong data-user-name>Student</strong><span data-user-goal>AI Engineer</span></span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+        <div class="search"><span class="search-ico">🔍</span><input type="text" placeholder="Search..." /></div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+          <button class="icon-btn" aria-label="Notifications">🔔<span class="dot"></span></button>
+          <a href="profile.html" class="avatar" data-user-initial>S</a>
+        </div>
+      </header>
+
+      <main class="content" id="profile-root">
+        <div class="page-head"><h1>My Profile 👤</h1><p>Your student profile and learning progress.</p></div>
+
+        <!-- Display -->
+        <div id="profile-display">
+          <div class="profile-header">
+            <span class="avatar" data-p-initial>S</span>
+            <div class="p-info">
+              <h2 data-p-name>Student</h2>
+              <p><span data-p-course>—</span> · <span data-p-year>—</span></p>
+              <p data-p-college>—</p>
+            </div>
+            <button class="btn btn-primary" id="edit-profile" style="margin-left:auto;">Edit Profile</button>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="widget">
+              <div class="widget-head"><h3>Details</h3></div>
+              <div class="info-grid">
+                <div class="info-item"><div class="k">Email</div><div class="v" data-p-email>—</div></div>
+                <div class="info-item"><div class="k">Career Goal</div><div class="v" data-p-goal>—</div></div>
+                <div class="info-item"><div class="k">Course</div><div class="v" data-p-course>—</div></div>
+                <div class="info-item"><div class="k">Year</div><div class="v" data-p-year>—</div></div>
+                <div class="info-item"><div class="k">College</div><div class="v" data-p-college>—</div></div>
+                <div class="info-item"><div class="k">Daily Study Time</div><div class="v" data-p-studytime>—</div></div>
+              </div>
+            </div>
+
+            <div class="widget">
+              <div class="widget-head"><h3>Skills</h3></div>
+              <div class="chip-list" id="profile-skills"></div>
+              <div class="widget-head" style="margin-top:24px;"><h3>Learning Progress</h3></div>
+              <div class="skill">
+                <div class="skill-row"><span>Overall Roadmap</span><span>60%</span></div>
+                <div class="progress-bar"><span data-pct="60"></span></div>
+              </div>
+              <div class="skill">
+                <div class="skill-row"><span>Projects Built</span><span>40%</span></div>
+                <div class="progress-bar"><span data-pct="40"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Edit form -->
+        <div id="profile-edit" class="hidden">
+          <div class="widget" style="max-width:640px;">
+            <div class="widget-head"><h3>Edit Profile</h3></div>
+            <form id="profile-form">
+              <div class="form-grid">
+                <div class="field"><label>Full Name</label><input type="text" name="name" /></div>
+                <div class="field"><label>College</label><input type="text" name="college" /></div>
+                <div class="field"><label>Course</label><input type="text" name="course" /></div>
+                <div class="field">
+                  <label>Year</label>
+                  <select name="year">
+                    <option>1st Year</option><option>2nd Year</option>
+                    <option>3rd Year</option><option>4th Year</option>
+                  </select>
+                </div>
+                <div class="field"><label>Career Goal</label><input type="text" name="goal" /></div>
+                <div class="field full"><label>Skills (comma separated)</label><input type="text" name="skills" placeholder="Python, SQL, ..." /></div>
+              </div>
+              <div style="display:flex;gap:12px;margin-top:16px;">
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+                <button type="button" class="btn btn-outline" id="cancel-edit">Cancel</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="backdrop"></div>
+  <script src="js/main.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

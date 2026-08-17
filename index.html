@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Student Platform — your AI-powered career companion for learning, projects, resumes and interview prep." />
+  <title>AI Student Platform — Build Your Future With AI</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AI</span>
+        <span>Student Platform</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <span data-theme-icon>🌙</span>
+        </button>
+        <a href="signup.html" class="btn btn-primary btn-sm">Get Started</a>
+        <button class="nav-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill">🚀 Your AI-powered career companion</span>
+        <h1>Build Your Future <span class="text-gradient">With AI</span></h1>
+        <p class="lead">
+          Your AI-powered career companion for learning, projects, resumes, and
+          interview preparation. Learn smarter. Build projects. Prepare for your career.
+        </p>
+        <div class="hero-cta">
+          <a href="signup.html" class="btn btn-primary btn-lg">Get Started</a>
+          <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12K+</strong><span>Students learning</span></div>
+          <div class="stat"><strong>50+</strong><span>Career roadmaps</span></div>
+          <div class="stat"><strong>4.9★</strong><span>Student rating</span></div>
+        </div>
+      </div>
+
+      <!-- Dashboard preview -->
+      <div class="preview-card reveal">
+        <div class="preview-top">
+          <span class="greet">Good Afternoon 👋</span>
+          <span class="preview-dots"><span></span><span></span><span></span></span>
+        </div>
+        <div class="preview-row">
+          <div class="preview-tile">
+            <div class="label">Career Goal</div>
+            <div class="value">AI Engineer</div>
+          </div>
+          <div class="preview-tile">
+            <div class="label">Progress</div>
+            <div class="preview-ring">
+              <div class="ring" style="--pct:60" data-pct="60"></div>
+            </div>
+          </div>
+        </div>
+        <div class="preview-tile" style="margin-bottom:16px;">
+          <div class="label">Today's Tasks</div>
+          <ul class="preview-tasks">
+            <li><span class="tick">✓</span> Complete Python Functions</li>
+            <li><span>○</span> Learn NumPy</li>
+            <li><span>○</span> Build Mini Project</li>
+          </ul>
+        </div>
+        <div class="preview-tile">
+          <div class="label" style="margin-bottom:8px;">Skills</div>
+          <div class="preview-skill">
+            <div class="srow"><span>Python</span><span>80%</span></div>
+            <div class="bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="preview-skill">
+            <div class="srow"><span>HTML/CSS</span><span>75%</span></div>
+            <div class="bar"><span style="width:75%"></span></div>
+          </div>
+          <div class="preview-skill">
+            <div class="srow"><span>JavaScript</span><span>45%</span></div>
+            <div class="bar"><span style="width:45%"></span></div>
+          </div>
+          <div class="preview-skill">
+            <div class="srow"><span>Machine Learning</span><span>20%</span></div>
+            <div class="bar"><span style="width:20%"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trust strip ===== -->
+  <div class="trust">
+    <div class="container">
+      <p>Trusted by students from top institutions</p>
+      <div class="trust-logos">
+        <span>IIT</span><span>NIT</span><span>BITS</span><span>VIT</span><span>DU</span><span>Amity</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Features ===== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Features</span>
+        <h2>Everything you need to launch your career</h2>
+        <p>Six AI-powered tools designed to take you from learning to landing the job.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🗺️</div>
+          <h3>AI Career Roadmap</h3>
+          <p>Get a personalized roadmap based on your career goal, with clear stages and skills to master.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💬</div>
+          <h3>AI Study Assistant</h3>
+          <p>Get help understanding difficult concepts, any time, with a friendly study companion.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💡</div>
+          <h3>Project Generator</h3>
+          <p>Discover project ideas based on your skills and interests, with steps and outcomes.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📄</div>
+          <h3>Resume Builder</h3>
+          <p>Create a professional student resume with a live preview and instant editing.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎤</div>
+          <h3>Interview Preparation</h3>
+          <p>Practice technical and HR interviews with realistic questions and instant feedback.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>Skill Gap Analysis</h3>
+          <p>Understand which skills you need to develop to reach your target role faster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How It Works ===== -->
+  <section class="section" id="how" style="background:var(--surface);">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How It Works</span>
+        <h2>Three simple steps to get started</h2>
+        <p>From your first profile to your first offer — we guide you all the way.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="num">01</div>
+          <h3>Create Your Profile</h3>
+          <p>Tell us about your education, skills and career goal so we can personalize everything.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">02</div>
+          <h3>Get Your Plan</h3>
+          <p>Receive personalized career and learning recommendations tailored to your goal.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">03</div>
+          <h3>Build Your Future</h3>
+          <p>Learn skills, build projects, improve your resume and prepare for interviews.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple pricing for every student</h2>
+        <p>Start free. Upgrade when you're ready to accelerate.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <h3>Free</h3>
+          <div class="price">₹0</div>
+          <ul>
+            <li>Career roadmap</li>
+            <li>Basic project generator</li>
+            <li>Basic resume builder</li>
+            <li>Limited study assistant</li>
+          </ul>
+          <a href="signup.html" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+        <div class="price-card featured reveal">
+          <h3>Student Pro</h3>
+          <div class="price">₹199<span>/month</span></div>
+          <ul>
+            <li>Personalized roadmap</li>
+            <li>More project ideas</li>
+            <li>Advanced resume builder</li>
+            <li>Interview preparation</li>
+            <li>Full study assistant</li>
+          </ul>
+          <button class="btn btn-primary btn-block" disabled>Coming Soon</button>
+        </div>
+        <div class="price-card reveal">
+          <h3>College</h3>
+          <div class="price">Contact Us</div>
+          <ul>
+            <li>Student management</li>
+            <li>College dashboard</li>
+            <li>Career tracking</li>
+            <li>Student analytics</li>
+          </ul>
+          <a href="#about" class="btn btn-outline btn-block">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2>Ready to build your future with AI?</h2>
+        <p>Join thousands of students learning smarter, building projects, and landing their dream roles.</p>
+        <a href="signup.html" class="btn btn-primary btn-lg">Get Started — It's Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">AI</span>
+            <span>Student Platform</span>
+          </a>
+          <p>Your AI-powered career companion. Learn smarter. Build projects. Prepare for your career.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#how">How It Works</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="login.html">Login</a>
+          <a href="signup.html">Sign Up</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 AI Student Platform. Built for students, with ❤️. A frontend demo project.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

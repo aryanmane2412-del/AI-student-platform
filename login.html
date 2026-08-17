@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="auth-wrap">
+    <!-- Branding panel -->
+    <aside class="auth-aside">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AI</span>
+        <span>Student Platform</span>
+      </a>
+      <div>
+        <h2>Welcome back 👋</h2>
+        <p>Continue building your future. Pick up right where you left off with your personalized dashboard.</p>
+      </div>
+      <div class="auth-quote">
+        <p>"This platform helped me plan my path to becoming an AI Engineer step by step."</p>
+        <div class="who">— Ananya, B.Sc AI Student</div>
+      </div>
+    </aside>
+
+    <!-- Form panel -->
+    <main class="auth-main">
+      <div class="auth-card">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">AI</span>
+          <span>Student Platform</span>
+        </a>
+        <h1>Log in to your account</h1>
+        <p class="sub">Enter your details to access your dashboard.</p>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="you@example.com" autocomplete="email" />
+            <div class="error">Enter a valid email address</div>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••" autocomplete="current-password" />
+            <div class="error">Password must be at least 6 characters</div>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox"><input type="checkbox" /> Remember me</label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Login</button>
+        </form>
+
+        <div class="divider">or continue with</div>
+        <button class="btn btn-google" id="google-btn">
+          <span>🔵</span> Continue with Google
+        </button>
+
+        <p class="auth-foot">Don't have an account? <a href="signup.html">Create account</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
