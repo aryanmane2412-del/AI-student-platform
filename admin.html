@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel — AI Student Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- ===== Passcode gate ===== -->
+  <div id="admin-gate" class="gate-wrap">
+    <div class="gate-card">
+      <a href="index.html" class="logo"><span class="logo-mark">AI</span><span>Student Platform</span></a>
+      <h1>Admin Panel 🔒</h1>
+      <p class="sub">Enter the admin passcode to manage courses and materials.</p>
+      <form id="admin-gate-form">
+        <div class="field">
+          <input type="password" id="admin-pass" placeholder="Admin passcode" autocomplete="off" />
+        </div>
+        <div class="gate-error" id="gate-error">Incorrect passcode. Try again.</div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg mt-2">Unlock</button>
+      </form>
+      <p class="gate-hint">Demo passcode: <strong>admin</strong> · frontend-only, no real authentication.</p>
+    </div>
+  </div>
+
+  <!-- ===== Admin panel ===== -->
+  <div id="admin-panel" class="hidden">
+    <div class="app" style="grid-template-columns:1fr;">
+      <div class="main">
+        <header class="topbar">
+          <a href="index.html" class="logo" style="font-size:1rem;"><span class="logo-mark">AI</span><span>Admin</span></a>
+          <div class="topbar-actions">
+            <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"><span data-theme-icon>🌙</span></button>
+            <a href="dashboard.html" class="btn btn-outline btn-sm">Student View</a>
+          </div>
+        </header>
+
+        <main class="content" style="max-width:960px;">
+          <div class="page-head">
+            <h1>Course Management 🗂️</h1>
+            <p>Upload courses and PDF materials — the platform's AI distributes them to students based on their career goal, year and skills.</p>
+          </div>
+
+          <!-- Stats -->
+          <div class="grid grid-3" style="margin-bottom:24px;">
+            <div class="stat-card"><div class="label">📚 Courses</div><div class="num" id="stat-courses">0</div></div>
+            <div class="stat-card"><div class="label">📄 With PDF</div><div class="num" id="stat-pdfs">0</div></div>
+            <div class="stat-card"><div class="label">🎯 Career Tracks</div><div class="num" id="stat-goals">0</div></div>
+          </div>
+
+          <!-- Upload form -->
+          <div class="widget" style="margin-bottom:28px;">
+            <div class="widget-head"><h3 id="form-title">Upload New Course</h3></div>
+            <form id="course-form">
+              <div class="form-grid">
+                <div class="field full">
+                  <label>Course Title *</label>
+                  <input type="text" name="title" placeholder="e.g. Deep Learning with PyTorch" />
+                </div>
+                <div class="field">
+                  <label>Category</label>
+                  <select name="category">
+                    <option>Programming</option>
+                    <option>Artificial Intelligence</option>
+                    <option>Machine Learning</option>
+                    <option>Data Science</option>
+                    <option>Web Development</option>
+                    <option>App Development</option>
+                    <option>Career Skills</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label>Level</label>
+                  <select name="level">
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label>Duration</label>
+                  <input type="text" name="duration" placeholder="e.g. 4 weeks" />
+                </div>
+                <div class="field">
+                  <label>Skills / Tags (comma separated)</label>
+                  <input type="text" name="tags" placeholder="Python, Machine Learning" />
+                </div>
+                <div class="field full">
+                  <label>Target Career Goals * <span style="font-weight:400;color:var(--text-soft);">(who should get this course)</span></label>
+                  <div class="goal-checks" id="goal-checks"></div>
+                </div>
+                <div class="field full">
+                  <label>Description</label>
+                  <textarea name="description" rows="3" placeholder="What will students learn in this course?"></textarea>
+                </div>
+                <div class="field full">
+                  <label>Course PDF / Material (optional)</label>
+                  <label class="file-field">
+                    📎 Click to attach a PDF (max 15 MB)
+                    <input type="file" name="pdf" accept="application/pdf" />
+                  </label>
+                </div>
+              </div>
+              <div style="display:flex;gap:12px;margin-top:18px;">
+                <button type="submit" class="btn btn-primary">Upload Course</button>
+                <button type="button" class="btn btn-outline" id="reset-form">Clear</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Course list -->
+          <div class="widget">
+            <div class="widget-head"><h3>All Courses</h3></div>
+            <div id="course-table"></div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/courses-data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

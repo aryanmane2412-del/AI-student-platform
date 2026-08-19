@@ -1,0 +1,326 @@
+/* ==========================================================================
+   AI Student Platform — admin.css
+   Styles for the admin panel (admin.html) and the student courses page
+   (courses.html). Builds on style.css + dashboard.css tokens.
+   ========================================================================== */
+
+/* ---------- Admin passcode gate ---------- */
+.gate-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--bg);
+}
+
+.gate-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 40px 34px;
+  text-align: center;
+}
+
+.gate-card .logo {
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.gate-card h1 {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.gate-card p.sub {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-bottom: 24px;
+}
+
+.gate-card .field {
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.gate-card input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.gate-card input:focus {
+  outline: none;
+  border-color: var(--brand-500);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.gate-error {
+  display: none;
+  color: var(--danger);
+  font-size: 0.82rem;
+  margin: 8px 0 4px;
+  text-align: left;
+}
+
+.gate-hint {
+  margin-top: 18px;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+/* ---------- Career-goal checkbox chips ---------- */
+.goal-checks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.goal-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 500;
+  transition: var(--transition);
+  user-select: none;
+}
+
+.goal-check:hover {
+  border-color: var(--brand-500);
+}
+
+.goal-check.on {
+  border-color: var(--brand-500);
+  background: var(--gradient-soft);
+  color: var(--brand-600);
+  font-weight: 700;
+}
+
+.goal-check input {
+  accent-color: var(--brand-500);
+}
+
+/* ---------- File upload field ---------- */
+.file-field {
+  border: 1.5px dashed var(--border);
+  border-radius: var(--radius-sm);
+  padding: 18px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.file-field:hover {
+  border-color: var(--brand-500);
+  color: var(--brand-600);
+}
+
+.file-field input[type="file"] {
+  display: block;
+  margin: 10px auto 0;
+  max-width: 100%;
+}
+
+/* ---------- Admin course table ---------- */
+.course-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+  background: var(--surface);
+  transition: var(--transition);
+}
+
+.course-row:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.cr-title {
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cr-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.cr-goals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cr-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* ---------- Student course cards ---------- */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.course-card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.course-card.recommended {
+  border-color: var(--brand-500);
+  box-shadow: var(--shadow-md);
+}
+
+.rec-badge {
+  position: absolute;
+  top: -11px;
+  left: 18px;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.lv {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.lv-beg { background: color-mix(in srgb, var(--success) 15%, transparent); color: var(--success); }
+.lv-int { background: color-mix(in srgb, var(--warning) 15%, transparent); color: var(--warning); }
+.lv-adv { background: color-mix(in srgb, var(--danger) 15%, transparent); color: var(--danger); }
+
+.cc-cat {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  font-weight: 600;
+}
+
+.course-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.cc-desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.cc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.cc-why {
+  background: var(--gradient-soft);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  color: var(--brand-600);
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.cc-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
+.cc-dur {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cc-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.cc-nopdf {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+  font-style: italic;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .goal-checks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .course-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cr-actions {
+    width: 100%;
+  }
+  .cr-actions .btn {
+    flex: 1;
+  }
+}
+
+@media (max-width: 560px) {
+  .goal-checks {
+    grid-template-columns: 1fr;
+  }
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}
