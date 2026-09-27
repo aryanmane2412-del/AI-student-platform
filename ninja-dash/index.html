@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ninja Dash</title>
+
+  <!-- Link to our stylesheet (controls how the page looks) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main container that holds everything in the game -->
+  <main id="game-container">
+
+    <!-- START SCREEN: shown when the page first loads -->
+    <section id="start-screen">
+      <h1 class="game-title">Ninja Dash</h1>
+      <p class="game-subtitle">Run. Jump. Dash.</p>
+      <button id="start-button" type="button">Start Game</button>
+    </section>
+
+    <!-- GAME CANVAS: hidden at first, shown after clicking Start Game.
+         The actual gameplay will be drawn here in later stages. -->
+    <canvas id="game-canvas" width="800" height="450" class="hidden"></canvas>
+
+  </main>
+
+  <!-- Our game logic. Loaded at the end so the HTML above already exists. -->
+  <script src="js/game.js"></script>
+</body>
+</html>

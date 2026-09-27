@@ -1,0 +1,88 @@
+/* ===== Basic reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Page background and centering ===== */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;      /* center vertically */
+  justify-content: center;  /* center horizontally */
+  padding: 16px;
+  background: #0f1117;
+  color: #e6e6e6;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== Game area (holds the start screen and the canvas) ===== */
+#game-container {
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;     /* same shape as the 800x450 canvas */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1d29;
+  border: 2px solid #2c3145;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+
+/* ===== Start screen ===== */
+#start-screen {
+  text-align: center;
+  padding: 24px;
+}
+
+.game-title {
+  font-size: clamp(2.2rem, 8vw, 4rem); /* shrinks on small screens */
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #ff4757;
+  text-shadow: 0 0 12px rgba(255, 71, 87, 0.6);
+}
+
+.game-subtitle {
+  margin: 8px 0 28px;
+  font-size: clamp(0.9rem, 3vw, 1.1rem);
+  color: #9aa0b4;
+}
+
+/* ===== Start Game button ===== */
+#start-button {
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: #ff4757;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s;
+}
+
+#start-button:hover {
+  background: #ff6b78;
+  transform: scale(1.05);
+}
+
+#start-button:active {
+  transform: scale(0.97);
+}
+
+/* ===== Game canvas ===== */
+#game-canvas {
+  width: 100%;   /* stretch to fill the game area */
+  height: 100%;
+  display: block;
+  background: #000000;
+}
+
+/* ===== Helper class used by JavaScript to hide elements ===== */
+.hidden {
+  display: none !important;
+}
