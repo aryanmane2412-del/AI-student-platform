@@ -1,0 +1,641 @@
+E:Document mp=8 len=0000 [] lvl=001
+  X:xmlns mp=6 len=0000 [] 
+    A:ISO mp=5 len=0070 [urn:iso:std:iso:20022:tech:xsd:pain.001.001.09] ref=XMLNSV9 exit=FI_CGI_DMEE_EXIT_W_BADI  IF 2:FPM_CGI-XMLNS = 1:SPACE
+    A:Para mp=2 len=0070 [FPM_CGI-XMLNS]   IF 2:FPM_CGI-XMLNS <> 1:SPACE
+  X:xmlns:xsi mp=6 len=0000 [] 
+    A:ISO mp=5 len=0070 [http://www.w3.org/2001/XMLSchema-instance] exit=FI_CGI_DMEE_EXIT_W_BADI  IF 2:FPM_CGI-XSI = 1:SPACE
+    A:Para mp=2 len=0070 [FPM_CGI-XSI]   IF 2:FPM_CGI-XSI <> 1:SPACE
+  X:xsi:schemaLocation mp=6 len=0000 [FPM_CGI-SCHEMALOCATION] 
+    A:schemaLocationExit mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI  IF 2:FPM_CGI-SCHEMALOCATION = 1:SPACE
+    A:Para mp=2 len=0000 [FPM_CGI-SCHEMALOCATION]   IF 2:FPM_CGI-SCHEMALOCATION <> 1:SPACE
+  E:CstmrCdtTrfInitn mp=8 len=0000 [] lvl=001
+    T:Version mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=V9 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+    E:GrpHdr mp=8 len=0000 [] lvl=001
+      E:MsgId mp=5 len=0035 [FPAYHX-RENUM] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+      E:CreDtTm mp=5 len=0025 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+      E:Authstn mp=8 len=0000 [] lvl=001
+        E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+        E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+      E:NbOfTxs mp=4 len=0008 [] lvl=001
+        A: mp= len= [] ref=TX
+      E:CtrlSum mp=4 len=0018 [] lvl=001
+        A: mp= len= [] ref=EA
+        A: mp= len= [] ref=IA
+      E:InitgPty mp=8 len=0000 [] lvl=001
+        E:Nm mp=5 len=0000 [FPAYHX-NAMEZ] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+        E:Id mp=8 len=0000 [] lvl=001
+          E:OrgId mp=8 len=0000 [] lvl=001
+            E:AnyBIC mp=5 len=0011 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+            T:-Othr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INITGOTHR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+            E:Othr mp=8 len=0000 [] lvl=001  IF 3:-INITGOTHR-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+              E:SchmeNm mp=8 len=0000 [] lvl=001
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+              E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          E:PrvtId mp=8 len=0000 [] lvl=001
+            E:Othr mp=8 len=0000 [] lvl=001
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+        E:CtctDtls mp=8 len=0000 [] lvl=001
+          E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          E:Othr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          T:-Othr1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=OTHR1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          E:Othr mp=8 len=0000 [] lvl=001  IF 3:OTHR1-1 = 1:SPACE
+            E:ChanlTp mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] ref=CHNLTP1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+            E:Id mp=5 len=0128 [FI_CGI_DMEE_EXIT_W_BADI] ref=ID1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          T:-Othr2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=OTHR2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          E:Othr mp=8 len=0000 [] lvl=001  IF 3:OTHR2-1 = 1:SPACE
+            E:ChanlTp mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] ref=CHNLTP2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+            E:Id mp=5 len=0128 [FI_CGI_DMEE_EXIT_W_BADI] ref=ID2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          T:-Othr3 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=OTHR3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          E:Othr mp=8 len=0000 [] lvl=001  IF 3:OTHR3-1 = 1:SPACE
+            E:ChanlTp mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] ref=CHNLTP3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+            E:Id mp=5 len=0128 [FI_CGI_DMEE_EXIT_W_BADI] ref=ID3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          T:-Othr4 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=OTHR4 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+          E:Othr mp=8 len=0000 [] lvl=001  IF 3:OTHR4-1 = 1:SPACE
+            E:ChanlTp mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] ref=CHNLTP4 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+            E:Id mp=5 len=0128 [FI_CGI_DMEE_EXIT_W_BADI] ref=ID4 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+      T:FwdgAgt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=FWDGAGT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+      E:FwdgAgt mp=8 len=0000 [] lvl=001  IF 3:FWDGAGT-1 NE 1:SPACE
+        E:FinInstnId mp=8 len=0000 [] lvl=001
+          E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+        E:BrnchId mp=8 len=0000 [] lvl=001
+          E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=001
+    E:PmtInf mp=8 len=0000 [] lvl=002
+      E:PmtInfId mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:PmtMtd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:BtchBookg mp=5 len=0000 [FPM_CGI-BATCH_BOOKING] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      T:-NbOfTxs mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-NBOFTXS exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:NbOfTxs mp=4 len=0008 [] ref=TX2 lvl=002  IF 3:-NBOFTXS-1 = 1:SPACE
+        A: mp= len= [] ref=TX
+      T:-CtrlSum mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CTRLSUM exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:CtrlSum mp=4 len=0018 [] ref=IA2 lvl=002  IF 3:-CTRLSUM-1 = 1:SPACE
+        A: mp= len= [] ref=EA
+        A: mp= len= [] ref=IA
+      T:-PmtTpInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PMTTPINF exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:ReqdExctnDt mp=8 len=0000 [] lvl=002
+        E:Dt mp=5 len=0010 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:Dbtr mp=8 len=0000 [] lvl=002
+        E:Nm mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        T:-PstlAdr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTRPSTLADR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:PstlAdr mp=8 len=0000 [] lvl=002
+          E:Ctry mp=1 len=0002 [PL] lvl=002
+          E:AdrLine mp=1 len=0035 [Al. Prymasa Tysiaclecia 81A] lvl=002
+          E:AdrLine mp=1 len=0035 [01-242 Warszawa] lvl=002
+        E:Id mp=8 len=0000 [] lvl=002
+          E:OrgId mp=8 len=0000 [] lvl=002
+            E:BICOrBEI mp=5 len=0011 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:AnyBIC mp=5 len=0011 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR1-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR2-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr3 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR3-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr4 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR4 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR4-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr5 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR5 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR5-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr6 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR6 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR6-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr7 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR7 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR7-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr8 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR8 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR8-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-Othr9 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHR9 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHR9-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            T:-OthrA mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DBTROTHRA exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002  IF 3:-DBTROTHRA-1 = 1:SPACE
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:SchmeNm mp=8 len=0000 [] lvl=002
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        T:-CtryOfRes mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CTRYOFRES exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:CtryOfRes mp=2 len=0000 [FPAYHX-LAND1] lvl=002  IF 3:-CTRYOFRES-1 = 1:SPACE
+        T:-CtctDtls mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CTCTDTLS exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:CtctDtls mp=8 len=0000 [] lvl=002  IF 3:-CTCTDTLS-1 = 1:SPACE
+          E:NmPrfx mp=5 len=0000 [FPAYH-SALUT] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:Nm mp=2 len=0000 [FPAYH-NAMP1] lvl=002
+          E:PhneNb mp=2 len=0000 [FPAYH-TELF1] lvl=002  IF 2:FPAYH-TELF1 CA 1:'+'
+          E:MobNb mp=2 len=0000 [FPAYH-TELF2] lvl=002  IF 2:FPAYH-TELF2 CA 1:'+'
+          E:FaxNb mp=2 len=0000 [FPAYH-TELFX] lvl=002  IF 2:FPAYH-TELFX CA 1:'+'
+          E:EmailAdr mp=2 len=0000 [FPAYH-INTAD] lvl=002
+      E:DbtrAcct mp=8 len=0000 [] lvl=002
+        E:Id mp=8 len=0000 [] lvl=002
+          E:IBAN mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:Othr mp=8 len=0000 [] lvl=002
+            E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:SchmeNm mp=8 len=0000 [] lvl=002
+              E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+              E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Issr mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:Tp mp=8 len=0000 [] lvl=002
+          E:Cd mp=5 len=0000 [FPAYHX-UBKON] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        T:-Ccy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CCY exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+        T:-Prxy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PRXYD exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:Prxy mp=8 len=0000 [] lvl=002  IF 3:-PRXYD-1 = 1:SPACE
+          E:Tp mp=8 len=0000 [] lvl=002
+            E:Cd mp=1 len=0000 [] lvl=002
+            E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:DbtrAgt mp=8 len=0000 [] lvl=002
+        E:FinInstnId mp=8 len=0000 [] lvl=002
+          T:-ClrSysMmbId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CLRSYSMMBID exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:ClrSysMmbId mp=8 len=0000 [] lvl=002
+            E:ClrSysId mp=8 len=0000 [] lvl=002
+              E:Cd mp=1 len=0005 [PLKNR] lvl=002
+            E:MmbId mp=2 len=0008 [FPAYH-UBNKL] lvl=002
+          E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          T:-PstlAdr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PSTLADR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:PstlAdr mp=8 len=0000 [] lvl=002  IF 3:-PSTLADR-1 = 1:SPACE
+            E:StrtNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:TwnNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+            E:Ctry mp=2 len=0000 [FPAYHX-UBISO] lvl=002
+            T:AdrLine1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=DBADRLINE1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+            E:AdrLine mp=3 len=0070 [FPAYHX-UBSTR] lvl=002
+            T:AdrLine2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=DBADRLINE2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+            E:AdrLine mp=3 len=0070 [FPAYHX-UBORT] lvl=002
+          E:Othr mp=8 len=0000 [] lvl=002
+            E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:BrnchId mp=8 len=0000 [] lvl=002
+          E:Id mp=5 len=0000 [FPAYHX-UBRCH] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:InstrForDbtrAgt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      T:-UltmtDbtr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ULTMTDBTR2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:UltmtDbtr mp=8 len=0000 [] lvl=002  IF 3:-ULTMTDBTR2-1 <> 1:'X'
+        E:Nm mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+        E:Id mp=8 len=0000 [] lvl=002
+          E:OrgId mp=8 len=0000 [] lvl=002
+            E:Othr mp=8 len=0000 [] lvl=002
+              E:Id mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      T:-ChrgsAcct mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CHRGSACCT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+      E:ChrgsAcct mp=8 len=0000 [] lvl=002  IF 3:-CHRGSACCT-1 = 1:SPACE
+        E:Id mp=8 len=0000 [] lvl=002
+          E:IBAN mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
+          E:Othr mp=8 len=0000 [] lvl=002
+            E:Id mp=2 len=0000 [FPAYHX-DTGBK] lvl=002
+        E:Ccy mp=2 len=0000 [FPAYHX-DTGIS] lvl=002
+      E:CdtTrfTxInf mp=8 len=0000 [] ref=TX lvl=003
+        T:PmtRef mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:PL_Domestic mp=1 len=0001 [D] ref=PLDOM lvl=003  IF 2:FPAYH-ZBNKS = 1:'PL' AND | 2:FPAYH-WAERS = 1:'PLN'
+        T:PL_SEPA mp=1 len=0001 [S] ref=PLSEPA lvl=003  IF 2:FPAYH-WAERS = 1:'EUR' AND | 2:FPAYH-UZAWE = 1:'SE'
+        T:PL_Split mp=1 len=0001 [X] ref=PLSPLT lvl=003  IF 2:FPAYH-ZBNKS = 1:'PL' AND | 2:FPAYH-WAERS = 1:'PLN' AND | 2:FPAYH-UZAWE = 1:'SP'
+        E:PmtId mp=8 len=0000 [] lvl=003
+          E:InstrId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-EndToEndId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ENDTOENDID exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:EndToEndId_Exit mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=ENDTOENDID_E exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:EndToEndId mp=6 len=0000 [] lvl=003  IF 3:-ENDTOENDID-1 = 1:SPACE
+            A:PAYD2 mp=2 len=0035 [DMEE_PAYD-TEXT] ref=E2E  IF 3:ENDTOENDID_E-1 = 1:SPACE
+            A:EXIT mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] ref=E2E_E exit=FI_CGI_DMEE_EXIT_W_BADI  IF 3:ENDTOENDID_E-1 <> 1:SPACE
+            A:NOTPROVIDED mp=1 len=0012 [NOTPROVIDED]   IF 3:E2E-1A = 1:SPACE AND | 3:E2E_E-1 = 1:SPACE
+          T:-UETR mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-UETR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:UETR mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-UETR-1 = 1:SPACE
+        T:-PmtTpInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PMTTPINF1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:PmtTpInf mp=8 len=0000 [] lvl=003  IF 3:PLDOM-1 = 1:SPACE OR | 2:FPAYH-ZSTC1 <> 1:SPACE OR | 3:PLSPLT-1 <> 1:SPACE
+          E:InstrPrty mp=1 len=0004 [NORM] lvl=003  IF 3:PLDOM-1 = 1:SPACE AND | 3:PLSEPA-1 = 1:SPACE
+          E:SvcLvl mp=8 len=0000 [] lvl=003  IF 3:PLSEPA-1 <> 1:SPACE
+            E:Cd mp=1 len=0004 [SEPA] lvl=003
+          E:LclInstrm mp=8 len=0000 [] lvl=003  IF 3:PLDOM-1 <> 1:SPACE AND | 2:FPAYH-ZSTC1 <> 1:SPACE
+            E:Prtry mp=6 len=0035 [] lvl=003
+              A:WL mp=1 len=0009 [/WL!/IDC/] 
+              A:NIP mp=2 len=0016 [FPAYH-ZSTC1] 
+              A:End mp=1 len=0001 [/] 
+          E:CtgyPurp mp=8 len=0000 [] lvl=003  IF 3:PLSPLT-1 <> 1:SPACE
+            E:Cd mp=1 len=0004 [VATX] lvl=003
+        E:Amt mp=8 len=0000 [] lvl=003
+          T:-EqvtAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-EQVTAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:InstdAmt mp=2 len=0015 [FPAYH-RWBTR] ref=IA lvl=003  IF 3:-EQVTAMT-1 = 1:'X'
+            X:Ccy mp=2 len=0000 [FPAYH-WAERS] 
+          E:EqvtAmt mp=8 len=0000 [] lvl=003  IF 3:-EQVTAMT-1 = 1:SPACE
+            E:Amt mp=2 len=0015 [FPAYH-RWBTR] ref=EA exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              X:Ccy mp=2 len=0000 [FPAYH-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI
+            E:CcyOfTrf mp=5 len=0000 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:ChrgBr mp=1 len=0004 [SHAR] lvl=003  IF 3:PLDOM-1 = 1:SPACE AND | 3:PLSEPA-1 = 1:SPACE
+        E:ChrgBr mp=1 len=0004 [SLEV] lvl=003  IF 3:PLSEPA-1 <> 1:SPACE
+        T:-ChqInstr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CHQINSTR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:ChqInstr mp=8 len=0000 [] lvl=003  IF 3:-CHQINSTR-1 <> 1:'X'
+          E:ChqTp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-ChqNb mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CHQNB exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:ChqNb mp=2 len=0000 [FPAYHX-CHECK] lvl=003  IF 3:-CHQNB-1 <> 1:'X'
+          E:DlvryMtd mp=8 len=0004 [] lvl=003
+            E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Prtry mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-DlvrTo mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DLVRTO exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:DlvrTo mp=8 len=0000 [] lvl=003  IF 3:-DLVRTO-1 <> 1:'X'
+            E:Nm mp=5 len=0140 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Adr mp=8 len=0000 [] lvl=003
+              E:AdrTp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Dept mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:SubDept mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:StrtNm mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:BldgNb mp=5 len=0016 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:PstCd mp=5 len=0016 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:TwnNm mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:CtrySubDvsn mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Ctry mp=5 len=0002 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:AdrLine mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:InstrPrty mp=5 len=0000 [FPAYHX-DTURG] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-ChqMtrtyDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CHQMTRTYDT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:ChqMtrtyDt mp=6 len=0010 [] lvl=003  IF 3:-CHQMTRTYDT-1 <> 1:'X'
+            A:YYYY mp=2 len=0004 [FPAYH-VALUT] 
+            A:- mp=1 len=0001 [-] 
+            A:MM mp=2 len=0002 [FPAYH-VALUT] 
+            A:- mp=1 len=0001 [-] 
+            A:DD mp=2 len=0002 [FPAYH-VALUT] 
+          E:FrmsCd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:PrtLctn mp=5 len=0003 [100] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-UltmtDbtr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ULTMTDBTR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:UltmtDbtr mp=8 len=0000 [] lvl=003  IF 3:-ULTMTDBTR-1 <> 1:'X'
+          E:Nm mp=2 len=0070 [FPAYP-BNAME] lvl=003
+          T:-Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ULTMTDBTRID exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Id mp=8 len=0000 [] lvl=003  IF 3:-ULTMTDBTRID-1 <> 1:'X'
+            E:OrgId mp=8 len=0000 [] lvl=003
+              E:Othr mp=8 len=0000 [] lvl=003
+                E:Id mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-PstlAdr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PSTLADR1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:PstlAdr mp=8 len=0000 [] lvl=003  IF 3:-PSTLADR1-1 = 1:SPACE
+            T:-PstlAdr_More_Nodes_UltmtDbtr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PSTLADRMOR1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Dept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:SubDept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:StrtNm mp=2 len=0060 [FPAYP-REF01] lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:BldgNb mp=2 len=0010 [FPAYP-REF01] lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:PstCd mp=2 len=0010 [FPAYP-REF01] lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:TwnNm mp=2 len=0000 [FPAYP-BORT1] lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:CtrySubDvsn mp=2 len=0010 [FPAYP-REF01] lvl=003  IF 3:-PSTLADRMOR1-1 = 1:SPACE
+            E:Ctry mp=2 len=0000 [FPAYP-BLAND] lvl=003
+            E:AdrLine mp=2 len=0000 [FPAYP-BSTRAS] lvl=003
+          T:-CtryOfRes mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CTRYOFRES1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:CtryOfRes mp=2 len=0000 [FPAYP-BLAND] lvl=003  IF 3:-CTRYOFRES1-1 = 1:SPACE
+        T:-IntrmyAgt1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INTRMYAGT1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:IntrmyAgt1 mp=8 len=0000 [] lvl=003  IF 3:-INTRMYAGT1-1 <> 1:'X'
+          E:FinInstnId mp=8 len=0000 [] lvl=003
+            E:BICFI mp=2 len=0000 [FPAYH-BSWIFT1] lvl=003
+            T:-ClrSysMmbId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-IACLRSYSMMB exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+            E:ClrSysMmbId mp=8 len=0000 [] lvl=003  IF 3:-IACLRSYSMMB-1 <> 1:'X'
+              E:MmbId mp=5 len=0000 [FPAYHX-BECSIC1_EXT] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:PstlAdr mp=8 len=0000 [] lvl=003
+              E:Ctry mp=2 len=0000 [FPAYH-BNKS1] lvl=003
+          E:BrnchId mp=8 len=0000 [] lvl=003
+            E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-IntrmyAgt1Acct mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INTRMYAGT1A exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:IntrmyAgt1Acct mp=8 len=0000 [] lvl=003  IF 3:-INTRMYAGT1A-1 <> 1:'X'
+          E:Id mp=8 len=0000 [] lvl=003
+            E:IBAN mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Othr mp=8 len=0000 [] lvl=003
+              E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:SchmeNm mp=8 len=0000 [] lvl=003
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Tp mp=8 len=0000 [] lvl=003
+            E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Ccy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-CdtrAgt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDTRAGT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:CdtrAgt mp=8 len=0000 [] lvl=003  IF 3:PLDOM-1 <> 1:SPACE OR | 2:FPAYH-ZSWIF <> 1:SPACE
+          E:FinInstnId mp=8 len=0000 [] lvl=003
+            E:BICFI mp=2 len=0011 [FPAYH-ZSWIF] lvl=003  IF 3:PLDOM-1 = 1:SPACE
+            E:ClrSysMmbId mp=8 len=0000 [] lvl=003  IF 3:PLDOM-1 <> 1:SPACE
+              E:MmbId mp=2 len=0008 [FPAYH-ZBNKL] lvl=003
+        T:-CdtrAgtAcct mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDTRAGTACCT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:CdtrAgtAcct mp=8 len=0000 [] lvl=003  IF 3:-CDTRAGTACCT-1 <> 1:'X'
+          E:Id mp=8 len=0000 [] lvl=003
+            E:Othr mp=8 len=0000 [] lvl=003
+              E:Id mp=5 len=0000 [FPAYH-BKREF] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:Cdtr mp=8 len=0000 [] lvl=003
+          E:Nm mp=5 len=0070 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-PstlAdr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDPSTLADR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:PstlAdr mp=8 len=0000 [] lvl=003  IF 3:-CDPSTLADR-1 <> 1:'X'
+            T:-PstlAdr_More_Nodes_Cdtr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PSTLADRMOR2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Dept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:SubDept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:StrtNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:BldgNb mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:BldgNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:Flr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:PstBx mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:Room mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:PstCd mp=5 len=0000 [FPAYH-ZPSTL] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:TwnNm mp=5 len=0035 [FPAYH-ZORT1] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:TwnLctnNm mp=5 len=0035 [FPAYH-ZORT1] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:DstrctNm mp=5 len=0035 [FPAYH-ZORT1] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:CtrySubDvsn mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR2-1 <> 1:'X'
+            E:Ctry mp=5 len=0000 [FPAYHX-ZLISO] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:AdrLine1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=CDADRLINE1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:AdrLine mp=3 len=0000 [] lvl=003
+            T:AdrLine2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=CDADRLINE2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:AdrLine mp=3 len=0000 [] lvl=003
+          T:-Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDID exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Id mp=8 len=0000 [] lvl=003  IF 3:-CDID-1 <> 1:'X'
+            T:-OrgId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDORGID exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:OrgId mp=8 len=0000 [] lvl=003  IF 3:-CDORGID-1 <> 1:'X'
+              E:BICOrBEI mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:AnyBIC mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Othr mp=8 len=0000 [] lvl=003
+                E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:SchmeNm mp=8 len=0000 [] lvl=003
+                  E:Cd mp=5 len=0004 [CUST] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                  E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:-PrvtId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDPRVTID exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:PrvtId mp=8 len=0000 [] lvl=003  IF 3:-CDPRVTID-1 <> 1:'X'
+              E:DtAndPlcOfBirth mp=8 len=0000 [] lvl=003
+                E:BirthDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:PrvcOfBirth mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:CityOfBirth mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:CtryOfBirth mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Othr mp=8 len=0000 [] lvl=003
+                E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:SchmeNm mp=8 len=0000 [] lvl=003
+                  E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                  E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:CtryOfRes mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:CtctDtls mp=8 len=0000 [] lvl=003
+            E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:EmailAdr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Othr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-CdtrAcct mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDTRACCT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:CdtrAcct mp=8 len=0000 [] lvl=003  IF 3:-CDTRACCT-1 <> 1:'X'
+          E:Id mp=8 len=0000 [] lvl=003
+            E:IBAN mp=5 len=0000 [FPAYH-ZIBAN] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:-Othr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDACOTHR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Othr mp=8 len=0000 [] lvl=003  IF 3:-CDACOTHR-1 <> 1:'X'
+              E:Id mp=5 len=0000 [FPAYHX-ZBNKN_EXT] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:SchmeNm mp=8 len=0000 [] lvl=003
+                E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Issr mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Tp mp=8 len=0000 [] lvl=003
+            E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+          E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 2:FPAYH-KOINH <> 2:FPAYH-ZNME1
+          T:-Prxy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PRXYC exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Prxy mp=8 len=0000 [] lvl=003  IF 3:-PRXYC-1 = 1:SPACE
+            E:Tp mp=8 len=0000 [] lvl=003
+              E:Cd mp=1 len=0000 [] lvl=003
+              E:Prtry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Id mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-UltmtCdtr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ULTMTCDTR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:UltmtCdtr mp=8 len=0000 [] lvl=003  IF 3:-ULTMTCDTR-1 <> 1:'X'
+          E:Nm mp=2 len=0070 [FPAYP-NAME1] lvl=003
+          E:PstlAdr mp=8 len=0000 [] lvl=003
+            T:-PstlAdr_More_Nodes_UltmtCdtr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PSTLADRMOR3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Dept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:SubDept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:StrtNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:BldgNb mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:PstCd mp=5 len=0000 [FPAYH-ZPSTL] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:TwnNm mp=5 len=0000 [FPAYP-ORT01] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:CtrySubDvsn mp=5 len=0000 [FPAYP-REGIO] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-PSTLADRMOR3-1 = 1:SPACE
+            E:Ctry mp=5 len=0000 [FPAYP-LAND1] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:AdrLine mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:CtryOfRes mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-InstrForCdtrAgt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INSTRFORCD exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:InstrForCdtrAgt mp=8 len=0000 [] lvl=003  IF 3:-INSTRFORCD-1 = 1:SPACE
+          E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:InstrInf mp=2 len=0000 [FPAYP-SGTXT] lvl=003
+        T:-InstrForCdtrAgtUETR mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INSTRCDUETR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+        E:InstrForCdtrAgt mp=8 len=0000 [] lvl=003  IF 3:-INSTRCDUETR-1 = 1:SPACE
+          E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:InstrInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-InstrForDbtrAgt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INSTRFORDB exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:InstrForDbtrAgt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-INSTRFORDB-1 = 1:SPACE
+        T:-Purp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-PURP exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:Purp mp=8 len=0000 [] lvl=003  IF 3:PLDOM-1 <> 1:SPACE
+          E:Prtry mp=1 len=0004 [PLKR] lvl=003
+        T:-RgltryRptg mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RGLTRYRPTG exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:RgltryRptg mp=8 len=0000 [] lvl=003  IF 3:-RGLTRYRPTG-1 = 1:SPACE
+          E:DbtCdtRptgInd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Authrty mp=8 len=0000 [] lvl=003
+            E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Ctry mp=5 len=0000 [FPAYP-LANDL] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Dtls mp=8 len=0000 [] lvl=003
+            E:Tp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Dt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Ctry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Cd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Amt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              X:Ccy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI
+            E:Inf mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-RgltryRptg2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RGLTRYRPTG2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:RgltryRptg mp=8 len=0000 [] lvl=003  IF 3:-RGLTRYRPTG2-1 = 1:SPACE
+          T:DbtCdtRptgInd2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGDCRI2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:DbtCdtRptgInd mp=3 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Authrty mp=8 len=0000 [] lvl=003
+            E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:Ctry2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGACTRY exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+            E:Ctry mp=3 len=0000 [FPAYP-LANDL] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Dtls mp=8 len=0000 [] lvl=003
+            T:Tp2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGTP2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Tp mp=3 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:Dt2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGDT2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+            E:Dt mp=3 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:Ctry2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGCTRY2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Ctry mp=3 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            T:Cd2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGCD2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Cd mp=3 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Amt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              X:Ccy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI
+            T:Inf2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=RGLRPTGINF2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Inf mp=3 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-Tax mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-TAX exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:Tax mp=8 len=0000 [] lvl=003  IF 3:-TAX-1 = 1:SPACE
+          E:Cdtr mp=8 len=0000 [] lvl=003
+            E:TaxId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:RegnId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:TaxTp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Dbtr mp=8 len=0000 [] lvl=003
+            E:TaxId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:RegnId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:TaxTp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Authstn mp=8 len=0000 [] lvl=003
+              E:Titl mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:AdmstnZn mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:RefNb mp=2 len=0000 [FPAYP-XBLNR] lvl=003
+          E:Mtd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:TtlTaxblBaseAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            X:Ccy mp=5 len=0000 [FPAYP-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI
+          E:TtlTaxAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            X:Ccy mp=5 len=0000 [FPAYP-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI
+          E:Dt mp=6 len=0010 [] lvl=003
+            A:YYYY mp=2 len=0004 [SYST-DATLO] 
+            A:- mp=1 len=0001 [-] 
+            A:MM mp=2 len=0002 [SYST-DATLO] 
+            A:- mp=1 len=0001 [-] 
+            A:DD mp=2 len=0002 [SYST-DATLO] 
+          E:SeqNb mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Rcrd mp=8 len=0000 [] lvl=003
+            E:Tp mp=1 len=0003 [WHT] ref=TAXTYPE lvl=003
+            E:Ctgy mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:CtgyDtls mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:DbtrSts mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:CertId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:FrmsCd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Prd mp=8 len=0000 [] lvl=003
+              E:Yr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Tp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:FrToDt mp=8 len=0000 [] lvl=003
+                E:FrDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:ToDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:TaxAmt mp=8 len=0000 [] lvl=003
+              E:Rate mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:TaxblBaseAmt mp=5 len=0018 [FPAYHX-HWISO] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                X:Ccy mp=2 len=0000 [FPAYHX-HWISO] 
+              E:TtlAmt mp=5 len=0018 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                X:Ccy mp=2 len=0000 [FPAYHX-HWISO] 
+            E:AddtlInf mp=8 len=0000 [] lvl=003
+              E:Dtls mp=8 len=0000 [] lvl=003
+                E:Prd mp=8 len=0000 [] lvl=003
+                  E:Yr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                  E:Tp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                  E:FrToDt mp=8 len=0000 [] lvl=003
+                    E:FrDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                    E:ToDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:Amt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        T:-RltdRmtInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RLTDRMTINF exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:RltdRmtInf mp=8 len=0000 [] lvl=003  IF 3:-RLTDRMTINF-1 = 1:SPACE
+          E:RmtId mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:RmtLctnMtd mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:RmtLctnElctrncAdr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:RmtLctnPstlAdr mp=8 len=0000 [] lvl=003
+            E:Nm mp=5 len=0140 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:Adr mp=8 len=0000 [] lvl=003
+              E:Dept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:SubDept mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:StrtNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:BldgNb mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:PstCd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:TwnNm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:CtrySubDvsn mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Ctry mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:AdrLine mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+        E:RmtInf mp=8 len=0000 [] lvl=003
+          T:-Ustrd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-USTRD exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Ustrd mp=5 len=0140 [DMEE_PAYD-TEXT] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003  IF 3:-USTRD-1 = 1:SPACE AND | 3:PLSPLT-1 = 1:SPACE
+          E:Ustrd mp=5 len=0140 [Z_DMEE_EXIT_PL_MBANK_SPLIT] exit=Z_DMEE_EXIT_PL_MBANK_SPLIT lvl=003  IF 3:PLSPLT-1 <> 1:SPACE
+          T:-StrdLevel3 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-STRD_LEV_3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Strd mp=8 len=0000 [] lvl=003  IF 3:-STRD_LEV_3-1 = 1:SPACE
+            E:CdtrRefInf mp=8 len=0000 [] lvl=003
+              T:-Tp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-TP_LEV_3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+              E:Tp mp=8 len=0000 [] lvl=003  IF 3:-TP_LEV_3-1 = 1:SPACE
+                E:CdOrPrtry mp=8 len=0000 [] lvl=003
+                  E:Cd mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                  E:Prtry mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+                E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Ref mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+            E:AddtlRmtInf mp=5 len=0000 [FPAYP-SGTXT] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          T:-StrdLv3CZ1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-STRDLV3CZ1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Strd mp=8 len=0000 [] lvl=003  IF 3:-STRDLV3CZ1-1 = 1:SPACE
+            E:CdtrRefInf mp=8 len=0000 [] lvl=003
+              T:Strd_Ref_CZ1 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=STRD_REF_CZ1 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Ref mp=3 len=0000 [] lvl=003
+          T:-StrdLv3CZ2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-STRDLV3CZ2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Strd mp=8 len=0000 [] lvl=003  IF 3:-STRDLV3CZ2-1 = 1:SPACE
+            E:CdtrRefInf mp=8 len=0000 [] lvl=003
+              T:Strd_Ref_CZ2 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=STRD_REF_CZ2 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Ref mp=3 len=0000 [] lvl=003
+          T:-StrdLv3CZ3 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-STRDLV3CZ3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+          E:Strd mp=8 len=0000 [] lvl=003  IF 3:-STRDLV3CZ3-1 = 1:SPACE
+            E:CdtrRefInf mp=8 len=0000 [] lvl=003
+              T:Strd_Ref_CZ3 mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=STRD_REF_CZ3 exit=FI_CGI_DMEE_EXIT_W_BADI lvl=003
+              E:Ref mp=3 len=0000 [] lvl=003
+          T:-Strd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-STRD exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+          E:Strd mp=8 len=0000 [] lvl=004  IF 3:-STRD-1 = 1:SPACE
+            T:-RfrdDocInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RFRDDOCINF exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            E:RfrdDocInf mp=8 len=0000 [] lvl=004  IF 3:-RFRDDOCINF-1 = 1:SPACE
+              E:Tp mp=8 len=0000 [] lvl=004
+                E:CdOrPrtry mp=8 len=0000 [] lvl=004
+                  E:Cd mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+                  E:Prtry mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:Nb mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              T:-RltdDt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RLTDDT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:RltdDt mp=5 len=0010 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-RLTDDT-1 = 1:SPACE
+            T:-RfrdDocAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RFRDDOCAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            E:RfrdDocAmt mp=8 len=0000 [] lvl=004  IF 3:-RFRDDOCAMT-1 = 1:SPACE
+              T:-DuePyblAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DUEPYBLAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:DuePyblAmt mp=5 len=0015 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-DUEPYBLAMT-1 = 1:SPACE
+                X:Ccy mp=2 len=0000 [FPAYHX-WAERS] 
+              T:-DscntApldAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-DSCNTAPLDAM exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:DscntApldAmt mp=5 len=0015 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-DSCNTAPLDAM-1 = 1:SPACE
+                X:Ccy mp=2 len=0000 [FPAYHX-WAERS] 
+              T:-CdtNoteAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDTNOTEAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:CdtNoteAmt mp=5 len=0015 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-CDTNOTEAMT-1 = 1:SPACE
+                X:Ccy mp=2 len=0000 [FPAYHX-WAERS] 
+              T:-TaxAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-TAXAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:TaxAmt mp=5 len=0015 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-TAXAMT-1 = 1:SPACE
+                X:Ccy mp=2 len=0000 [FPAYHX-WAERS] 
+              T:-AdjstmntAmtAndRsn mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ADJSTMNTAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=000
+              E:AdjstmntAmtAndRsn mp=8 len=0000 [] lvl=004  IF 3:-ADJSTMNTAMT-1 = 1:SPACE
+                E:Amt mp=5 len=0015 [FPAYHX-WAERS] ref=TAXAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+                  X:Ccy mp=2 len=0000 [FPAYHX-WAERS] 
+                E:CdtDbtInd mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+                E:Rsn mp=3 len=0000 [WHT] lvl=004
+                E:AddtlInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              T:-RmtdAmt mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-RMTDAMT exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:RmtdAmt mp=5 len=0015 [FPAYHX-WAERS] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-RMTDAMT-1 = 1:SPACE
+                X:Ccy mp=2 len=0000 [FPAYHX-WAERS] 
+            T:-CdtrRefInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-CDTRREFINF exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            E:CdtrRefInf mp=8 len=0000 [] lvl=004  IF 3:-CDTRREFINF-1 = 1:SPACE
+              T:-Tp mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-TP exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:Tp mp=8 len=0000 [] lvl=004  IF 3:-TP-1 = 1:SPACE
+                E:CdOrPrtry mp=8 len=0000 [] lvl=004
+                  E:Cd mp=5 len=0004 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+                  E:Prtry mp=5 len=0035 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+                E:Issr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+              E:Ref mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            T:-Invcr mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INVCR exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            E:Invcr mp=8 len=0000 [] lvl=004  IF 3:-INVCR-1 = 1:SPACE
+              E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            T:-Invcee mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-INVCEE exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            E:Invcee mp=8 len=0000 [] lvl=004  IF 3:-INVCEE-1 = 1:SPACE
+              E:Nm mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            T:-AddtlRmtInf mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] ref=-ADDTLRMTINF exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004
+            E:AddtlRmtInf mp=5 len=0000 [FPAYP-SGTXT] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=004  IF 3:-ADDTLRMTINF-1 = 1:SPACE
+    T:PmtTrailer mp=5 len=0000 [FI_CGI_DMEE_EXIT_W_BADI] exit=FI_CGI_DMEE_EXIT_W_BADI lvl=002
