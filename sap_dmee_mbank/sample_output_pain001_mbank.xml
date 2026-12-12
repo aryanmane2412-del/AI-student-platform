@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Expected F110 output of tree Z10_PL_MBANK_PAIN09: one file, one PmtInf (house bank BRE / BRPLN),
+     four transactions covering mBank examples 7.1-7.4: domestic + White List, domestic split (VATX),
+     foreign (USD), SEPA (EUR). Values are test data. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CstmrCdtTrfInitn>
+    <GrpHdr>
+      <MsgId>20261212PL01S103015</MsgId>
+      <CreDtTm>2026-12-12T10:30:15</CreDtTm>
+      <NbOfTxs>4</NbOfTxs>
+      <InitgPty>
+        <Nm>BERICAP POLSKA Sp. z o.o.</Nm>
+      </InitgPty>
+    </GrpHdr>
+    <PmtInf>
+      <PmtInfId>PL01S20261214BREBRPLN</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <ReqdExctnDt>
+        <Dt>2026-12-14</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>BERICAP POLSKA Sp. z o.o.</Nm>
+        <PstlAdr>
+          <Ctry>PL</Ctry>
+          <AdrLine>Al. Prymasa Tysiaclecia 81A</AdrLine>
+          <AdrLine>01-242 Warszawa</AdrLine>
+        </PstlAdr>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <IBAN>PL24114011240000280016001001</IBAN>
+        </Id>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <ClrSysMmbId>
+            <ClrSysId>
+              <Cd>PLKNR</Cd>
+            </ClrSysId>
+            <MmbId>11401124</MmbId>
+          </ClrSysMmbId>
+        </FinInstnId>
+      </DbtrAgt>
+      <!-- 7.1/7.2 domestic PLN with VAT White List marker -->
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>1001200000123412026</InstrId>
+          <EndToEndId>2000001234</EndToEndId>
+        </PmtId>
+        <PmtTpInf>
+          <LclInstrm>
+            <Prtry>/WL!/IDC/7580000692/</Prtry>
+          </LclInstrm>
+        </PmtTpInf>
+        <Amt>
+          <InstdAmt Ccy="PLN">12500.00</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <ClrSysMmbId>
+              <MmbId>10202964</MmbId>
+            </ClrSysMmbId>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>DOSTAWCA SP Z O O</Nm>
+          <PstlAdr>
+            <StrtNm>ul. Kopczynska 1</StrtNm>
+            <PstCd>00-065</PstCd>
+            <TwnNm>Warszawa</TwnNm>
+            <Ctry>PL</Ctry>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <IBAN>PL54102029640000660200593889</IBAN>
+          </Id>
+        </CdtrAcct>
+        <Purp>
+          <Prtry>PLKR</Prtry>
+        </Purp>
+        <RmtInf>
+          <Ustrd>FV 2026/12/001 FV 2026/12/002</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <!-- 7.2 domestic split payment (MPP) -->
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>1001200000123512026</InstrId>
+          <EndToEndId>2000001235</EndToEndId>
+        </PmtId>
+        <PmtTpInf>
+          <LclInstrm>
+            <Prtry>/WL!/IDC/7580000692/</Prtry>
+          </LclInstrm>
+          <CtgyPurp>
+            <Cd>VATX</Cd>
+          </CtgyPurp>
+        </PmtTpInf>
+        <Amt>
+          <InstdAmt Ccy="PLN">1230.00</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <ClrSysMmbId>
+              <MmbId>10202964</MmbId>
+            </ClrSysMmbId>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>DOSTAWCA SP Z O O</Nm>
+          <PstlAdr>
+            <StrtNm>ul. Kopczynska 1</StrtNm>
+            <PstCd>00-065</PstCd>
+            <TwnNm>Warszawa</TwnNm>
+            <Ctry>PL</Ctry>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <IBAN>PL54102029640000660200593889</IBAN>
+          </Id>
+        </CdtrAcct>
+        <Purp>
+          <Prtry>PLKR</Prtry>
+        </Purp>
+        <RmtInf>
+          <Ustrd>/VAT/230,00/IDC/7580000692/INV/FV 2026/12/003/TXT/BERICAP</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <!-- 7.1/7.3 foreign payment -->
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>1001200000123612026</InstrId>
+          <EndToEndId>2000001236</EndToEndId>
+        </PmtId>
+        <PmtTpInf>
+          <InstrPrty>NORM</InstrPrty>
+        </PmtTpInf>
+        <Amt>
+          <InstdAmt Ccy="USD">11.55</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DRESDEFFXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>NAMEOFBENEFICIARY</Nm>
+          <PstlAdr>
+            <StrtNm>Street 123a</StrtNm>
+            <PstCd>60311</PstCd>
+            <TwnNm>Frankfurt</TwnNm>
+            <Ctry>DE</Ctry>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <IBAN>DE09700202701890012872</IBAN>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INVOICE 4711</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <!-- 7.4 SEPA payment -->
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>1001200000123712026</InstrId>
+          <EndToEndId>2000001237</EndToEndId>
+        </PmtId>
+        <PmtTpInf>
+          <SvcLvl>
+            <Cd>SEPA</Cd>
+          </SvcLvl>
+        </PmtTpInf>
+        <Amt>
+          <InstdAmt Ccy="EUR">11.55</InstdAmt>
+        </Amt>
+        <ChrgBr>SLEV</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DRESDEFF</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>NAMEOFBENEFICIARY</Nm>
+          <PstlAdr>
+            <StrtNm>Kopenhagen St. 123a</StrtNm>
+            <PstCd>10115</PstCd>
+            <TwnNm>Berlin</TwnNm>
+            <Ctry>DE</Ctry>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <IBAN>DE09700202701890012872</IBAN>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INVOICE 4712</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+  </CstmrCdtTrfInitn>
+</Document>
